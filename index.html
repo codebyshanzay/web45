@@ -1,0 +1,71 @@
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Float Layout</title>
+    <style>
+/* LEFT SIDE: CSS STYLES */
+
+* {
+    font-family: Arial;
+}
+
+header {
+    background-color: purple;
+    padding: 10px;
+    text-align: center;
+    font-size: 39px;
+    color: yellow;
+}
+
+nav {
+    float: left;
+    width: 24%;
+    height: 300px;
+    background-color: brown;
+    padding: 20px;
+}
+
+article {
+    /* Note: The original code repeats 'height: 300px;' */
+    float: right;
+    padding: 44px;
+    width: 70%;
+    height: 307px; 
+    background-color: white;
+    color: red;
+}
+
+footer {
+    /* Clearing the floats (nav and article) is critical here, but not in the original image.
+       I'm reproducing the original code exactly, but be aware a real layout needs a fix! */
+    background-color: blue;
+    padding: 100px;
+    text-align: center;
+    color: orange;
+}
+    </style>
+</head>
+<body>
+    <!-- RIGHT SIDE: HTML STRUCTURE -->
+
+    <header>
+        <h2>Header of the page</h2>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Link 01</a></li>
+            <li><a href="#">Link 02</a></li>
+            <li><a href="#">Link 03</a></li>
+        </ul>
+    </nav>
+
+    <article>
+        <h1>Page contents</h1>
+    </article>
+
+    <footer>
+        <h1>Page Footer</h1>
+    </footer>
+</body>
+</html>
